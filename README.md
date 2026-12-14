@@ -90,19 +90,19 @@ Además incluye: registro e inicio de sesión, recuperación de contraseña (con
 Desde la terminal, dentro de la carpeta del proyecto:
 
 ```bash
-python Tilcayo_Speak.py
+python programa_1.py
 ```
 
 El programa se puede ejecutar desde cualquier carpeta: siempre trabaja en la carpeta donde está el archivo.
 
-Al abrirse, si existe `intro.mp4` se reproduce el video de introducción y luego aparece el login. Para empezar, pulsa **CREATE ACCOUNT**, completa los datos e inicia sesión.
+Al abrirse aparece el login. Para empezar, pulsa **CREATE ACCOUNT**, completa los datos e inicia sesión.
 
 ---
 
 ## Estructura del proyecto
 
 ```
-Tilcayo_Speak.py          Programa principal (interfaz y módulos)
+programa_1.py             Programa principal (interfaz y módulos)
 requirements.txt          Dependencias de Python
 preguntas_respuestas.py   Módulo Questions and Answers
 verbos.csv                Verbos de Flash Cards (con nivel, imagen y audio)
