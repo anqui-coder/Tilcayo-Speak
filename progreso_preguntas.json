@@ -1,0 +1,710 @@
+{
+ "lopezjuan123@gmail.com": {
+  "nivel_max": 3,
+  "mejores": {
+   "1": 94,
+   "2": 0,
+   "3": 3
+  },
+  "preguntas": {
+   "1|What is he doing?|He is asking a question.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is the boy doing?|He is laughing.": {
+    "estado": "Dominada",
+    "puntos": 7
+   },
+   "1|What is she doing?|She is reading a book.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is he doing?|He is singing a song.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is she doing?|She is sleeping.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is the girl doing?|She is crying.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is he doing?|He is cooking dinner.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is the boy doing?|He is dancing.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is he listening to?|He is listening to music.": {
+    "estado": "Dominada",
+    "puntos": 7
+   },
+   "1|Where is he walking?|He is walking in the park.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "2|Where does he like to walk?|He likes to walk in the park.": {
+    "estado": "Equivocada",
+    "puntos": 0
+   },
+   "2|Where does your friend live?|He lives near the university.": {
+    "estado": "Equivocada",
+    "puntos": 0
+   },
+   "2|What did they watch at the cinema?|They watched a movie at the cinema.": {
+    "estado": "Equivocada",
+    "puntos": 0
+   },
+   "2|Where did she go?|She went to the supermarket.": {
+    "estado": "Equivocada",
+    "puntos": 0
+   },
+   "2|What did he do all afternoon?|He studied for his exam all afternoon.": {
+    "estado": "Equivocada",
+    "puntos": 0
+   },
+   "2|Where did he forget his phone?|He forgot his phone at home.": {
+    "estado": "Equivocada",
+    "puntos": 0
+   },
+   "2|What is she cutting?|She is cutting the fabric.": {
+    "estado": "Equivocada",
+    "puntos": 0
+   },
+   "2|What is she sending?|She is sending a letter.": {
+    "estado": "Equivocada",
+    "puntos": 0
+   },
+   "2|What does he like to listen to?|He likes to listen to music.": {
+    "estado": "Equivocada",
+    "puntos": 0
+   },
+   "2|What does he want to learn?|He wants to learn how to cook.": {
+    "estado": "Equivocada",
+    "puntos": 0
+   },
+   "3|When did it rain?|It rained all afternoon yesterday.": {
+    "estado": "Equivocada",
+    "puntos": 3
+   },
+   "3|Why did he fall?|He fell on a banana peel.": {
+    "estado": "Equivocada",
+    "puntos": 0
+   }
+  },
+  "ronda": {
+   "nivel": "1",
+   "indice": 2,
+   "puntos": 20,
+   "claves": [
+    "1|What is she doing?|She is reading a book.",
+    "1|What is the girl doing?|She is crying.",
+    "1|Where is he walking?|He is walking in the park.",
+    "1|What is he doing?|He is asking a question.",
+    "1|What is he doing?|He is singing a song.",
+    "1|What is the boy doing?|He is laughing.",
+    "1|What is he listening to?|He is listening to music.",
+    "1|What is the boy doing?|He is dancing.",
+    "1|What is he doing?|He is cooking dinner.",
+    "1|What is she doing?|She is sleeping."
+   ],
+   "resumen": [
+    {
+     "pregunta": "What is she doing?",
+     "respuesta": "She is reading a book.",
+     "pts": 10,
+     "motivo": ""
+    },
+    {
+     "pregunta": "What is the girl doing?",
+     "respuesta": "She is crying.",
+     "pts": 10,
+     "motivo": ""
+    }
+   ]
+  }
+ },
+ "angeljim@gmail.com": {
+  "nivel_max": 3,
+  "mejores": {
+   "1": 100,
+   "2": 84,
+   "3": 7
+  },
+  "preguntas": {
+   "1|What is he doing?|He is cooking dinner.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|Where is he walking?|He is walking in the park.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is the boy doing?|He is laughing.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is she doing?|She is reading a book.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is the boy doing?|He is dancing.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is she doing?|She is sleeping.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is he doing?|He is singing a song.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is he doing?|He is asking a question.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is the girl doing?|She is crying.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is he listening to?|He is listening to music.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "2|What is she sending?|She is sending a letter.": {
+    "estado": "Equivocada",
+    "puntos": 3
+   },
+   "2|Where does your friend live?|He lives near the university.": {
+    "estado": "Dominada",
+    "puntos": 7
+   },
+   "2|What did they watch at the cinema?|They watched a movie at the cinema.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "2|What did he do all afternoon?|He studied for his exam all afternoon.": {
+    "estado": "Dominada",
+    "puntos": 7
+   },
+   "2|Where did she go?|She went to the supermarket.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "2|Where did he forget his phone?|He forgot his phone at home.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "2|What is she cutting?|She is cutting the fabric.": {
+    "estado": "Dominada",
+    "puntos": 7
+   },
+   "2|What does he want to learn?|He wants to learn how to cook.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "2|Where does he like to walk?|He likes to walk in the park.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "2|What does he like to listen to?|He likes to listen to music.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "3|What did you forget at home this morning?|I forgot my umbrella at home.": {
+    "estado": "Dominada",
+    "puntos": 7
+   }
+  },
+  "ronda": {
+   "nivel": "3",
+   "indice": 1,
+   "puntos": 7,
+   "claves": [
+    "3|What did you forget at home this morning?|I forgot my umbrella at home.",
+    "3|When did it rain?|It rained all afternoon yesterday.",
+    "3|When did he learn how to drive?|He learned how to drive last year.",
+    "3|Why did he fall?|He fell on a banana peel.",
+    "3|What does she watch at night?|She watches TV at night.",
+    "3|When do you play soccer with your friends?|We usually play soccer on weekends.",
+    "3|What does he wash on Saturdays?|He washes his car on Saturdays.",
+    "3|Where will your family travel at Christmas?|My family will travel to Spain.",
+    "3|Where did she walk after school?|She walked to the park.",
+    "3|Where does he swim?|He swims in the pool."
+   ],
+   "resumen": [
+    {
+     "pregunta": "What did you forget at home this morning?",
+     "respuesta": "I forgot my umbrella at home.",
+     "pts": 7,
+     "motivo": "Skipped"
+    }
+   ]
+  }
+ },
+ "nicolc@gmail.com": {
+  "nivel_max": 3,
+  "mejores": {
+   "1": 87,
+   "2": 39,
+   "3": 0
+  },
+  "preguntas": {
+   "1|What is the boy doing?|He is dancing.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is he listening to?|He is listening to music.": {
+    "estado": "Equivocada",
+    "puntos": 3
+   },
+   "1|What is he doing?|He is cooking dinner.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is she doing?|She is sleeping.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is the girl doing?|She is crying.": {
+    "estado": "Dominada",
+    "puntos": 7
+   },
+   "1|What is he doing?|He is singing a song.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is she doing?|She is reading a book.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|Where is he walking?|He is walking in the park.": {
+    "estado": "Dominada",
+    "puntos": 7
+   },
+   "1|What is he doing?|He is asking a question.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is the boy doing?|He is laughing.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "2|What is she cutting?|She is cutting the fabric.": {
+    "estado": "Equivocada",
+    "puntos": 2
+   },
+   "2|Where did she go?|She went to the supermarket.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "2|What did they watch at the cinema?|They watched a movie at the cinema.": {
+    "estado": "Equivocada",
+    "puntos": 0
+   },
+   "2|What does he like to listen to?|He likes to listen to music.": {
+    "estado": "Equivocada",
+    "puntos": 0
+   },
+   "2|Where did he forget his phone?|He forgot his phone at home.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "2|Where does your friend live?|He lives near the university.": {
+    "estado": "Dominada",
+    "puntos": 7
+   },
+   "2|What does he want to learn?|He wants to learn how to cook.": {
+    "estado": "Equivocada",
+    "puntos": 0
+   },
+   "2|Where does he like to walk?|He likes to walk in the park.": {
+    "estado": "Equivocada",
+    "puntos": 0
+   },
+   "2|What is she sending?|She is sending a letter.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "2|What did he do all afternoon?|He studied for his exam all afternoon.": {
+    "estado": "Equivocada",
+    "puntos": 0
+   }
+  },
+  "ronda": null
+ },
+ "miguel1100@gmail.com": {
+  "nivel_max": 2,
+  "mejores": {
+   "1": 97,
+   "2": 0,
+   "3": 0
+  },
+  "preguntas": {
+   "1|What is the girl doing?|She is crying.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is he doing?|He is asking a question.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is she doing?|She is reading a book.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is he listening to?|He is listening to music.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is she doing?|She is sleeping.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|Where is he walking?|He is walking in the park.": {
+    "estado": "Dominada",
+    "puntos": 7
+   },
+   "1|What is the boy doing?|He is laughing.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is the boy doing?|He is dancing.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is he doing?|He is singing a song.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is he doing?|He is cooking dinner.": {
+    "estado": "Dominada",
+    "puntos": 10
+   }
+  },
+  "ronda": null
+ },
+ "arcam@gmail.com": {
+  "nivel_max": 3,
+  "mejores": {
+   "1": 87,
+   "2": 71,
+   "3": 55
+  },
+  "preguntas": {
+   "1|What is she doing?|She is reading a book.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is he doing?|He is cooking dinner.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is the boy doing?|He is dancing.": {
+    "estado": "Dominada",
+    "puntos": 9
+   },
+   "1|What is he listening to?|He is listening to music.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is he doing?|He is singing a song.": {
+    "estado": "Dominada",
+    "puntos": 8
+   },
+   "1|What is he doing?|He is asking a question.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|Where is he walking?|He is walking in the park.": {
+    "estado": "Dominada",
+    "puntos": 7
+   },
+   "1|What is the boy doing?|He is laughing.": {
+    "estado": "Dominada",
+    "puntos": 9
+   },
+   "1|What is the girl doing?|She is crying.": {
+    "estado": "Equivocada",
+    "puntos": 6
+   },
+   "1|What is she doing?|She is sleeping.": {
+    "estado": "Dominada",
+    "puntos": 8
+   },
+   "2|What does he want to learn?|He wants to learn how to cook.": {
+    "estado": "Dominada",
+    "puntos": 9
+   },
+   "2|What does he like to listen to?|He likes to listen to music.": {
+    "estado": "Dominada",
+    "puntos": 7
+   },
+   "2|What did he do all afternoon?|He studied for his exam all afternoon.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "2|What is she sending?|She is sending a letter.": {
+    "estado": "Equivocada",
+    "puntos": 5
+   },
+   "2|What is she cutting?|She is cutting the fabric.": {
+    "estado": "Dominada",
+    "puntos": 8
+   },
+   "2|Where does he like to walk?|He likes to walk in the park.": {
+    "estado": "Dominada",
+    "puntos": 7
+   },
+   "2|Where did he forget his phone?|He forgot his phone at home.": {
+    "estado": "Equivocada",
+    "puntos": 3
+   },
+   "2|What did they watch at the cinema?|They watched a movie at the cinema.": {
+    "estado": "Dominada",
+    "puntos": 9
+   },
+   "2|Where does your friend live?|He lives near the university.": {
+    "estado": "Dominada",
+    "puntos": 7
+   },
+   "2|Where did she go?|She went to the supermarket.": {
+    "estado": "Equivocada",
+    "puntos": 6
+   },
+   "3|Where did she walk after school?|She walked to the park.": {
+    "estado": "Dominada",
+    "puntos": 7
+   },
+   "3|When do you play soccer with your friends?|We usually play soccer on weekends.": {
+    "estado": "Equivocada",
+    "puntos": 4
+   },
+   "3|Where does he swim?|He swims in the pool.": {
+    "estado": "Dominada",
+    "puntos": 9
+   },
+   "3|Why did he fall?|He fell on a banana peel.": {
+    "estado": "Equivocada",
+    "puntos": 3
+   },
+   "3|What does she watch at night?|She watches TV at night.": {
+    "estado": "Equivocada",
+    "puntos": 6
+   },
+   "3|When did he learn how to drive?|He learned how to drive last year.": {
+    "estado": "Dominada",
+    "puntos": 8
+   },
+   "3|Where will your family travel at Christmas?|My family will travel to Spain.": {
+    "estado": "Equivocada",
+    "puntos": 2
+   },
+   "3|When did it rain?|It rained all afternoon yesterday.": {
+    "estado": "Dominada",
+    "puntos": 7
+   },
+   "3|What did you forget at home this morning?|I forgot my umbrella at home.": {
+    "estado": "Equivocada",
+    "puntos": 5
+   },
+   "3|What does he wash on Saturdays?|He washes his car on Saturdays.": {
+    "estado": "Equivocada",
+    "puntos": 4
+   }
+  }
+ },
+ "adanmaster@gmail.com": {
+  "nivel_max": 2,
+  "mejores": {
+   "1": 81,
+   "2": 0,
+   "3": 0
+  },
+  "preguntas": {
+   "1|What is he listening to?|He is listening to music.": {
+    "estado": "Dominada",
+    "puntos": 7
+   },
+   "1|What is the boy doing?|He is laughing.": {
+    "estado": "Dominada",
+    "puntos": 7
+   },
+   "1|Where is he walking?|He is walking in the park.": {
+    "estado": "Dominada",
+    "puntos": 7
+   },
+   "1|What is she doing?|She is reading a book.": {
+    "estado": "Equivocada",
+    "puntos": 0
+   },
+   "1|What is the boy doing?|He is dancing.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is he doing?|He is asking a question.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is he doing?|He is singing a song.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is she doing?|She is sleeping.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is he doing?|He is cooking dinner.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is the girl doing?|She is crying.": {
+    "estado": "Dominada",
+    "puntos": 10
+   }
+  },
+  "ronda": null
+ },
+ "pedrica@gmail.com": {
+  "nivel_max": 1,
+  "mejores": {
+   "1": 30,
+   "2": 0,
+   "3": 0
+  },
+  "preguntas": {
+   "1|What is the girl doing?|She is crying.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is he doing?|He is singing a song.": {
+    "estado": "Dominada",
+    "puntos": 10
+   },
+   "1|What is he doing?|He is cooking dinner.": {
+    "estado": "Dominada",
+    "puntos": 10
+   }
+  },
+  "ronda": {
+   "nivel": "1",
+   "indice": 3,
+   "puntos": 30,
+   "claves": [
+    "1|What is the girl doing?|She is crying.",
+    "1|What is he doing?|He is singing a song.",
+    "1|What is he doing?|He is cooking dinner.",
+    "1|What is she doing?|She is sleeping.",
+    "1|What is the boy doing?|He is laughing.",
+    "1|What is the boy doing?|He is dancing.",
+    "1|Where is he walking?|He is walking in the park.",
+    "1|What is he listening to?|He is listening to music.",
+    "1|What is he doing?|He is asking a question.",
+    "1|What is she doing?|She is reading a book."
+   ],
+   "resumen": [
+    {
+     "pregunta": "What is the girl doing?",
+     "respuesta": "She is crying.",
+     "pts": 10,
+     "motivo": ""
+    },
+    {
+     "pregunta": "What is he doing?",
+     "respuesta": "He is singing a song.",
+     "pts": 10,
+     "motivo": ""
+    },
+    {
+     "pregunta": "What is he doing?",
+     "respuesta": "He is cooking dinner.",
+     "pts": 10,
+     "motivo": ""
+    }
+   ]
+  }
+ },
+ "pedrocalo@gmail.com": {
+  "nivel_max": 1,
+  "mejores": {
+   "1": 10,
+   "2": 0,
+   "3": 0
+  },
+  "preguntas": {
+   "1|What is he listening to?|He is listening to music.": {
+    "estado": "Dominada",
+    "puntos": 10
+   }
+  },
+  "ronda": {
+   "nivel": "1",
+   "indice": 1,
+   "puntos": 10,
+   "claves": [
+    "1|What is he listening to?|He is listening to music.",
+    "1|What is the girl doing?|She is crying.",
+    "1|Where is he walking?|He is walking in the park.",
+    "1|What is the boy doing?|He is dancing.",
+    "1|What is she doing?|She is reading a book.",
+    "1|What is he doing?|He is asking a question.",
+    "1|What is he doing?|He is singing a song.",
+    "1|What is he doing?|He is cooking dinner.",
+    "1|What is the boy doing?|He is laughing.",
+    "1|What is she doing?|She is sleeping."
+   ],
+   "resumen": [
+    {
+     "pregunta": "What is he listening to?",
+     "respuesta": "He is listening to music.",
+     "pts": 10,
+     "motivo": ""
+    }
+   ]
+  }
+ },
+ "calitosv@gmail.com": {
+  "nivel_max": 1,
+  "mejores": {
+   "1": 10,
+   "2": 0,
+   "3": 0
+  },
+  "preguntas": {
+   "1|What is he listening to?|He is listening to music.": {
+    "estado": "Dominada",
+    "puntos": 10
+   }
+  },
+  "ronda": {
+   "nivel": "1",
+   "indice": 1,
+   "puntos": 10,
+   "claves": [
+    "1|What is he listening to?|He is listening to music.",
+    "1|What is he doing?|He is singing a song.",
+    "1|What is the boy doing?|He is dancing.",
+    "1|What is he doing?|He is cooking dinner.",
+    "1|What is she doing?|She is sleeping.",
+    "1|Where is he walking?|He is walking in the park.",
+    "1|What is the boy doing?|He is laughing.",
+    "1|What is the girl doing?|She is crying.",
+    "1|What is she doing?|She is reading a book.",
+    "1|What is he doing?|He is asking a question."
+   ],
+   "resumen": [
+    {
+     "pregunta": "What is he listening to?",
+     "respuesta": "He is listening to music.",
+     "pts": 10,
+     "motivo": ""
+    }
+   ]
+  }
+ }
+}

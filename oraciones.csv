@@ -1,31 +1,31 @@
-nivel,oracion,traduccion,audio
-1,Daniel has two brothers.,Daniel tiene dos hermanos.,two.brother.mp3
-1,Ana reads a book.,Ana lee un libro.,read.book.mp3
-1,He plays the guitar.,Él toca la guitarra.,playguitar.mp3
-1,He washes his car.,Él lava su auto.,wash.car.mp3
-1,He is my friend.,Él es mi amigo.,is.friend.mp3
-1,He cleans his room.,Él limpia su cuarto.,clean.room.mp3
-1,He learns English.,Él aprende inglés.,learn.english.mp3
-1,She closes the door.,Ella cierra la puerta.,closes.door.mp3
-1,José chopped the salad.,José picó la ensalada.,chopped.salad.mp3
-1,We watch TV.,Nosotros vemos televisión.,watch.tv.mp3
-2,You always arrive late to class.,Tú siempre llegas tarde a clases.,always.class.mp3
-2,They watched a movie at the cinema.,Ellos vieron una pelicula en el cine.,cinema.mp3
-2,Pedro forgot her phone at home.,Pedro olvidó su teléfono en casa.,forgot.phone.mp3
-2,He wants to learn how to cook.,Él quiere aprender a cocinar.,learn.cook.mp3
-2,My sister like listen to music.,A mi hermana le gusta escuchar música.,listen.music.mp3
-2,My friend lives near the university.,Mi amigo vive cerca de la universidad.,live.university.mp3
-2,Laura studied for her exam all afternoon.,Laura estudió para su examen toda la tarde.,studied.afternoon.mp3
-2,Carolina went to the supermarket.,Carolina fue al supermercado.,supermarket PM.mp3
-2,Elena  traveled to Mexico on saturday.,Elena viajo a México el sábado.,travel.mexico.mp3
-2,My friend visited his grandmother.,Mi amigo visitó a su abuela.,visited.mp3
-3,She walked to the park after school.,Ella caminó al parque después de clases.,walked.park.mp3
-3,My friends and I usually play soccer on weekends.,Mis amigos y yo normalmente jugamos fútbol los fines de semana.,friends.playsoccer.mp3
-3,My family will travel to Spain at Christmas.,Mi familia viajará a España en Navidad.,travel.spain.mp3
-3,It rained all afternoon yesterday.,Ayer llovió toda la tarde.,rained.yesterday.mp3
-3,She took art classes during the summer.,Ella tomó clases de arte durante el verano.,class.during.mp3
-3,They will celebrate New Year with their friends.,Ellos celebrarán Año Nuevo con sus amigos.,celebrate.newyear.mp3
-3,I forgot my umbrella at home this morning.,Olvidé mi paraguas en casa esta mañana.,forgot.umbrella.mp3
-3,We went to the movies last week.,Nosotros fuimos al cine la semana pasada.,movie.lastweek.mp3
-3,She learned how to drive last year.,Ella aprendió a conducir el año pasado.,drive.lastyear.mp3
-3,She wants to save money for her birthday trip.,Ella quiere ahorrar dinero para su viaje de cumpleaños.,money.birthday.mp3
+nivel,oracion,traduccion,audio,imagen
+1,Daniel has two brothers.,Daniel tiene dos hermanos.,two.brother.mp3,two.brother.jpeg
+1,Ana reads a book.,Ana lee un libro.,read.book.mp3,read.jpeg
+1,He plays the guitar.,Él toca la guitarra.,playguitar.mp3,play.guitar.jpeg
+1,He washes his car.,Él lava su auto.,wash.car.mp3,wash.car.jpeg
+1,He is my friend.,Él es mi amigo.,is.friend.mp3,is.friend.jpeg
+1,He cleans his room.,Él limpia su cuarto.,clean.room.mp3,clean.room.jpeg
+1,He learns English.,Él aprende inglés.,learn.english.mp3,learning.english.jpeg
+1,He listens to music.,Él escucha música.,listen.mp3,listen.jpeg
+1,She cooks every day.,Ella cocina todos los dias,cook.every.mp3,cook.jpeg
+1,We watch TV.,Nosotros vemos televisión.,watch.tv.mp3,watch.tv.jpeg
+2,You always arrive late to class.,Tú siempre llegas tarde a clases.,always.class.mp3,arrive.jpeg
+2,They watched a movie at the cinema.,Ellos vieron una pelicula en el cine.,cinema.mp3,cinema.jpeg
+2,kati forgot her phone at home.,Kati olvidó su teléfono en casa.,forgot.mp3,forgot.phone.jpeg
+2,She sent a message to her friend yesterday.,Ella envió un mensaje a su amiga ayer.,sent.mp3,sent.jpeg
+2,My friend lives near the university.,Mi amigo vive cerca de la universidad.,live.university.mp3,live.university.jpeg
+2,Laura studied for her exam all afternoon.,Laura estudió para su examen toda la tarde.,studied.afternoon.mp3,studied.afternoon.jpeg
+2,Carolina went to the supermarket.,Carolina fue al supermercado.,supermarket PM.mp3,supermarket.jpeg
+2,Elena traveled to Mexico on saturday.,Elena viajó a México el sábado.,travel.mexico.mp3,travel.mexico.jpeg
+2,My friend visited his grandmother.,Mi amigo visitó a su abuela.,visited.mp3,visit.jpeg
+2,They walked to the park yesterday.,Ellos caminaron hacia el parque ayer.,walked.mp3,walked.jpeg
+3,Carlos fell off his chair while laughing.,Carlos se cayó de su silla mientras reía.,fell.mp3,fell.jpeg
+3,My friends and I usually play soccer on weekends.,Mis amigos y yo normalmente jugamos fútbol los fines de semana.,friends.playsoccer.mp3,play.soccer.jpeg
+3,My family will travel to Spain at Christmas.,Mi familia viajará a España en Navidad.,travel.spain.mp3,travel.spain.jeg
+3,It rained all afternoon yesterday.,Ayer llovió toda la tarde.,rained.yesterday.mp3,rained.jpeg
+3,She took art classes during the summer.,Ella tomó clases de arte durante el verano.,class.during.mp3,took.jpeg
+3,They will celebrate New Year with their friends.,Ellos celebrarán Año Nuevo con sus amigos.,celebrate.newyear.mp3,celebrate.jpeg
+3,She swims faster than her brother.,Ella nada más rápido que su hermano.,swin.mp3,swin.jpeg
+3,We went to the movies last week.,Nosotros fuimos al cine la semana pasada.,movie.lastweek.mp3,movie.jpeg
+3,She learned how to drive last year.,Ella aprendió a conducir el año pasado.,drive.lastyear.mp3,drive.jpeg
+3,She wants to save money for her birthday trip.,Ella quiere ahorrar dinero para su viaje de cumpleaños.,money.birthday.mp3,save.jpeg

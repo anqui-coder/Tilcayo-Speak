@@ -1,25 +1,24 @@
 id,frase,traduccion,nivel,estado,puntaje
-1,Hello!,¡Hola!,basico,No practicada,0
-2,Good morning.,Buenos días.,basico,No practicada,0
-3,Good afternoon.,Buenas tardes.,basico,No practicada,0
-4,Good evening.,Buenas noches.,basico,No practicada,0
-5,How are you?,¿Cómo estás?,basico,No practicada,0
-6,I am fine.,Estoy bien.,basico,No practicada,0
-7,Thank you.,Gracias.,basico,No practicada,0
-8,You're welcome.,De nada.,basico,No practicada,0
+1,Hello!,¡Hola!,basico,Equivocada,13
+2,Good morning.,Buenos días.,basico,Dominada,20
+3,Good afternoon.,Buenas tardes.,basico,Dominada,20
+4,Good evening.,Buenas noches.,basico,Dominada,20
+5,How are you?,¿Cómo estás?,basico,Dominada,20
+6,I am fine.,Estoy bien.,basico,Dominada,20
+7,Thank you.,Gracias.,basico,Dominada,20
+8,You're welcome.,De nada.,basico,Dominada,20
 9,Excuse me.,Disculpe.,basico,No practicada,0
 10,I'm sorry.,Lo siento.,basico,No practicada,0
-11,What's your name?,¿Cómo te llamas?,basico,No practicada,0
-12,My name is John.,Me llamo John.,basico,No practicada,0
-13,Nice to meet you.,Mucho gusto.,basico,No practicada,0
+11,What's your name?,¿Cómo te llamas?,basico,Dominada,20
+12,My name is John.,Me llamo John.,basico,Dominada,20
+13,Nice to meet you.,Mucho gusto.,basico,Dominada,20
 14,See you later.,Nos vemos luego.,basico,No practicada,0
-15,Have a nice day.,Que tengas un buen día.,basico,No practicada,0
-16,I don't understand.,No entiendo.,basico,No practicada,0
-17,Can you help me?,¿Puedes ayudarme?,basico,No practicada,0
+15,Have a nice day.,Que tengas un buen día.,basico,Dominada,20
+16,I don't understand.,No entiendo.,basico,Dominada,20
+17,Can you help me?,¿Puedes ayudarme?,basico,Dominada,20
 18,Where is the bathroom?,¿Dónde está el baño?,basico,No practicada,0
-19,How much is it?,¿Cuánto cuesta?,basico,No practicada,0
+19,How much is it?,¿Cuánto cuesta?,basico,Dominada,17
 20,I like it.,Me gusta.,basico,No practicada,0
-
 21,Could you repeat that please?,¿Podrías repetir eso por favor?,intermedio,No practicada,0
 22,What do you mean?,¿Qué quieres decir?,intermedio,No practicada,0
 23,I'm looking for a job.,Estoy buscando trabajo.,intermedio,No practicada,0
@@ -40,7 +39,6 @@ id,frase,traduccion,nivel,estado,puntaje
 38,What happened?,¿Qué pasó?,intermedio,No practicada,0
 39,That's interesting.,Eso es interesante.,intermedio,No practicada,0
 40,I completely forgot.,Lo olvidé completamente.,intermedio,No practicada,0
-
 41,As far as I know.,Hasta donde sé.,avanzado,No practicada,0
 42,To be honest with you.,Para ser honesto contigo.,avanzado,No practicada,0
 43,It's worth considering.,Vale la pena considerarlo.,avanzado,No practicada,0

@@ -1,0 +1,31 @@
+﻿nivel,pregunta,respuesta,falsa_1,falsa_2,falsa_3,imagen,trad_pregunta,trad_respuesta,audio,audio_respuesta
+1,What is she doing?,She is reading a book.,She is cooking dinner.,She is sleeping.,She is singing a song.,read.jpeg,¿Qué está haciendo ella?,Ella está leyendo un libro.,n1_01_pregunta.mp3,n1_01_respuesta.mp3
+1,What is he doing?,He is cooking dinner.,He is washing the car.,He is dancing.,He is sleeping.,cook.jpeg,¿Qué está haciendo él?,Él está cocinando la cena.,n1_02_pregunta.mp3,n1_02_respuesta.mp3
+1,What is the boy doing?,He is dancing.,He is swimming.,He is singing.,He is walking.,dance.jpeg,¿Qué está haciendo el niño?,Él está bailando.,n1_03_pregunta.mp3,n1_03_respuesta.mp3
+1,What is he listening to?,He is listening to music.,He is listening to the teacher.,He is listening to the rain.,He is listening to a friend.,listen.jpeg,¿Qué está escuchando él?,Él está escuchando música.,n1_04_pregunta.mp3,n1_04_respuesta.mp3
+1,What is he doing?,He is singing a song.,He is eating pizza.,He is playing soccer.,He is writing a letter.,sing.jpeg,¿Qué está haciendo él?,Él está cantando una canción.,n1_05_pregunta.mp3,n1_05_respuesta.mp3
+1,What is he doing?,He is asking a question.,He is cooking dinner.,He is crying.,He is reading a book.,ask.jpeg,¿Qué está haciendo él?,Él está haciendo una pregunta.,n1_06_pregunta.mp3,n1_06_respuesta.mp3
+1,Where is he walking?,He is walking in the park.,He is walking in the supermarket.,He is walking in the classroom.,He is walking in the cinema.,walk.jpeg,¿Dónde está caminando él?,Él está caminando en el parque.,n1_07_pregunta.mp3,n1_07_respuesta.mp3
+1,What is the boy doing?,He is laughing.,He is crying.,He is sleeping.,He is studying.,laugh.jpeg,¿Qué está haciendo el niño?,Él se está riendo.,n1_08_pregunta.mp3,n1_08_respuesta.mp3
+1,What is the girl doing?,She is crying.,She is laughing.,She is dancing.,She is eating.,cry.jpeg,¿Qué está haciendo la niña?,Ella está llorando.,n1_09_pregunta.mp3,n1_09_respuesta.mp3
+1,What is she doing?,She is sleeping.,She is swimming.,She is dancing.,She is reading.,sleep.jpeg,¿Qué está haciendo ella?,Ella está durmiendo.,n1_10_pregunta.mp3,n1_10_respuesta.mp3
+2,What does he want to learn?,He wants to learn how to cook.,,,,cook.jpeg,¿Qué quiere aprender él?,Él quiere aprender a cocinar.,n2_01_pregunta.mp3,n2_01_respuesta.mp3
+2,What does he like to listen to?,He likes to listen to music.,,,,listen.jpeg,¿Qué le gusta escuchar a él?,A él le gusta escuchar música.,n2_02_pregunta.mp3,n2_02_respuesta.mp3
+2,What did he do all afternoon?,He studied for his exam all afternoon.,,,,study.jpeg,¿Qué hizo él toda la tarde?,Él estudió para su examen toda la tarde.,n2_03_pregunta.mp3,n2_03_respuesta.mp3
+2,What is she sending?,She is sending a letter.,,,,send.jpeg,¿Qué está enviando ella?,Ella está enviando una carta.,n2_04_pregunta.mp3,n2_04_respuesta.mp3
+2,What is she cutting?,She is cutting the fabric.,,,,cut.jpeg,¿Qué está cortando ella?,Ella está cortando la tela.,n2_05_pregunta.mp3,n2_05_respuesta.mp3
+2,Where does he like to walk?,He likes to walk in the park.,,,,walk.jpeg,¿Dónde le gusta caminar a él?,A él le gusta caminar en el parque.,n2_06_pregunta.mp3,n2_06_respuesta.mp3
+2,Where did he forget his phone?,He forgot his phone at home.,,,,forget.jpeg,¿Dónde olvidó él su teléfono?,Él olvidó su teléfono en casa.,n2_07_pregunta.mp3,n2_07_respuesta.mp3
+2,What did they watch at the cinema?,They watched a movie at the cinema.,,,,cinema.jpeg,¿Qué vieron ellos en el cine?,Ellos vieron una película en el cine.,n2_08_pregunta.mp3,n2_08_respuesta.mp3
+2,Where does your friend live?,He lives near the university.,,,,near.jpeg,¿Dónde vive tu amigo?,Él vive cerca de la universidad.,n2_09_pregunta.mp3,n2_09_respuesta.mp3
+2,Where did she go?,She went to the supermarket.,,,,goSuper.jpeg,¿Adónde fue ella?,Ella fue al supermercado.,n2_10_pregunta.mp3,n2_10_respuesta.mp3
+3,Where did she walk after school?,She walked to the park.,,,,walk.jpeg,¿Adónde caminó ella después de clases?,Ella caminó al parque.,n3_01_pregunta.mp3,n3_01_respuesta.mp3
+3,When do you play soccer with your friends?,We usually play soccer on weekends.,,,,play.jpeg,¿Cuándo juegas fútbol con tus amigos?,Normalmente jugamos fútbol los fines de semana.,n3_02_pregunta.mp3,n3_02_respuesta.mp3
+3,Where does he swim?,He swims in the pool.,,,,swim.jpeg,¿Dónde nada él?,Él nada en la piscina.,n3_03_pregunta.mp3,n3_03_respuesta.mp3
+3,Why did he fall?,He fell on a banana peel.,,,,fall.jpeg,¿Por qué se cayó él?,Él se cayó en una cáscara de banana.,n3_04_pregunta.mp3,n3_04_respuesta.mp3
+3,What does she watch at night?,She watches TV at night.,,,,watch.jpeg,¿Qué ve ella por la noche?,Ella ve televisión por la noche.,n3_05_pregunta.mp3,n3_05_respuesta.mp3
+3,When did he learn how to drive?,He learned how to drive last year.,,,,drive.jpeg,¿Cuándo aprendió él a conducir?,Él aprendió a conducir el año pasado.,n3_06_pregunta.mp3,n3_06_respuesta.mp3
+3,Where will your family travel at Christmas?,My family will travel to Spain.,,,,travelS.jpeg,¿Adónde viajará tu familia en Navidad?,Mi familia viajará a España.,n3_07_pregunta.mp3,n3_07_respuesta.mp3
+3,When did it rain?,It rained all afternoon yesterday.,,,,rain.jpeg,¿Cuándo llovió?,Ayer llovió toda la tarde.,n3_08_pregunta.mp3,n3_08_respuesta.mp3
+3,What did you forget at home this morning?,I forgot my umbrella at home.,,,,umbrella.jpeg,¿Qué olvidaste en casa esta mañana?,Olvidé mi paraguas en casa.,n3_09_pregunta.mp3,n3_09_respuesta.mp3
+3,What does he wash on Saturdays?,He washes his car on Saturdays.,,,,car.jpeg,¿Qué lava él los sábados?,Él lava su auto los sábados.,n3_10_pregunta.mp3,n3_10_respuesta.mp3
